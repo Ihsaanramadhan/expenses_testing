@@ -1,0 +1,4 @@
+
+1. it cannot to be save, please help to fix it  
+2. Add the graphic on the index. html, so the user can check how many expenses before adding the new exepnses 
+3. when adding data, like rp 10.000, it will be automatically add and comma if 3 digit has been added 
